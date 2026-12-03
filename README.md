@@ -8,10 +8,10 @@
 - 官网云端 API 预设与提示词模板，软件端一键拉取
 - 邮箱注册、审批发码，客户端激活后使用内置模型与云端功能
 
-## 下载（v1.7.1，2026-12-03）
+## 下载（v1.7.2，2026-12-03）
 
-- Windows 便携版：[SuperGravity-1.7.1.exe](https://github.com/GLawas123/SuperGravity/releases/download/v1.7.1/SuperGravity-1.7.1.exe)
-- Windows 更新包：[SuperGravity-1.7.1-update.zip](https://github.com/GLawas123/SuperGravity/releases/download/v1.7.1/SuperGravity-1.7.1-update.zip)
-- Android APK：[SuperGravity-1.7.1-mobile.apk](https://github.com/GLawas123/SuperGravity/releases/download/v1.7.1/SuperGravity-1.7.1-mobile.apk)
+- Windows 便携版：[SuperGravity-1.7.2.exe](https://github.com/GLawas123/SuperGravity/releases/download/v1.7.2/SuperGravity-1.7.2.exe)
+- Windows 更新包：[SuperGravity-1.7.2-update.zip](https://github.com/GLawas123/SuperGravity/releases/download/v1.7.2/SuperGravity-1.7.2-update.zip)
+- Android APK：[SuperGravity-1.7.2-mobile.apk](https://github.com/GLawas123/SuperGravity/releases/download/v1.7.2/SuperGravity-1.7.2-mobile.apk)
 
 > 内置模型与云端预设需要联网并经官网服务端转发，模型密钥只保存在服务端；外接 API 的 Key 只存本机（DPAPI 加密），不上传。授权、额度与设备绑定在官网管理，详见官网 FAQ。
